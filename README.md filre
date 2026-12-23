@@ -1,0 +1,41 @@
+# Task 3: Exploratory Data Analysis (EDA) - Titanic Dataset
+
+## Project Overview
+This project performs Exploratory Data Analysis (EDA) on the Titanic dataset to understand the data and discover useful patterns and relationships.
+
+## Objective
+- Understand the dataset.
+- Handle missing values.
+- Perform data cleaning.
+- Analyze survival patterns.
+- Identify outliers and correlations.
+- Visualize important insights.
+
+## Dataset
+Titanic Dataset (`titanic.csv`)
+
+## Tools and Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Jupyter Notebook
+
+## Work Performed
+1. Imported required libraries.
+2. Loaded the Titanic dataset.
+3. Explored the dataset structure.
+4. Checked and handled missing values.
+5. Performed data cleaning.
+6. Analyzed statistical information.
+7. Created visualizations.
+8. Studied survival patterns and correlations.
+9. Identified important insights.
+
+## Conclusion
+Exploratory Data Analysis helped us understand the Titanic dataset, identify missing values, discover patterns, and gain useful insights before applying Machine Learning techniques.
+
+## Author
+Task 3 - Data Analysis Project
